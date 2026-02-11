@@ -1,0 +1,1 @@
+// Consolidated to App.tsx
